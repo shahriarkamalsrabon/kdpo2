@@ -1,0 +1,6 @@
+/* KDPO App-specific Overrides */
+
+/* Smooth page transitions */
+.App {
+  min-height: 100vh;
+}
